@@ -15,6 +15,9 @@ class Program
         dog.MakeSound();
         cat.MakeSound();
 
+        Console.WriteLine();
+
+
         // --- Abstract Classes and Methods ---
         Shape Circle = new Circle(5.0);
         Shape rectangle = new Rectangle(4.0, 6.0);
@@ -22,5 +25,15 @@ class Program
         Console.WriteLine("Shape Areas:");
         Console.WriteLine($"Circle Area: {Circle.GetArea():F2}");
         Console.WriteLine($"Rectangle Area: {rectangle.GetArea():F2}");
+
+        Console.WriteLine();
+
+
+        // --- Interfaces ---
+        Console.WriteLine("Movable Objects:");
+        IMovable car = new Car();
+        IMovable bicycle = new Bicycle();
+        car.Move();
+        bicycle.Move();
     }
 }
